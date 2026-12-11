@@ -6,7 +6,7 @@
 Identify phishing characteristics in a suspicious email sample.
 
 ## Sample analysed
-A fake **PayPal "Suspicious Activity"** email (screenshot in `screenshots/phishing_email_sample.png`).
+A fake **PayPal "Suspicious Activity"** email (screenshot in `phishing_email_sample.png`).
 
 ## What I did
 1. Obtained a sample phishing email (PayPal impersonation).
@@ -22,7 +22,7 @@ A fake **PayPal "Suspicious Activity"** email (screenshot in `screenshots/phishi
 |---|---|
 | `phishing_email.txt` | Text version of the email sample |
 | `phishing_email_detailed_report.md` | Detailed report: findings, IOCs, actions, prevention tips |
-| `screenshots/phishing_email_sample.png` | Screenshot of the analysed email |
+| `phishing_email_sample.png` | Screenshot of the analysed email |
 
 ## Tools used
 - Email screenshot / text viewer
