@@ -1,0 +1,26 @@
+==================== PHISHING EMAIL SAMPLE ====================
+(Text transcribed from the screenshot: screenshots/phishing_email_sample.png)
+
+Subject : PayPal Suspicious Activity
+From    : PayPal <paypal@securessoft.com>
+To      : alex.morgan@yourcompany.com
+
+---------------------------------------------------------------
+[PayPal logo]                                   Service Center
+---------------------------------------------------------------
+
+You were recently asked to take an action on your account and it
+looks like we didn't receive a requested response. We have found
+suspicious activity on the credit card linked to your PayPal
+account. You must confirm your identity to confirm that you are
+the owner of the credit card.
+
+To maintain account security, please provide documents confirming
+your identity. We've also imposed temporary limits on certain
+features on your PayPal account.
+
+[ VERIFY NOW ]      <-- button (real link target not visible in screenshot)
+
+---------------------------------------------------------------
+Footer links: Community | FAQ | Support | Resource site
+===============================================================
