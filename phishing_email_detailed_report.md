@@ -4,7 +4,7 @@
 |---|---|
 | **Task** | Cyber Security Internship, Task 2: Analyze a Phishing Email Sample |
 | **Analyst** | R. Divya |
-| **Sample** | PayPal "Suspicious Activity" phishing email (`screenshots/phishing_email_sample.png`) |
+| **Sample** | PayPal "Suspicious Activity" phishing email (`phishing_email_sample.png`) |
 | **Text version** | `phishing_email.txt` |
 | **Tools used** | Email screenshot review, MxToolbox Email Header Analyzer (free) for header checks |
 | **Final verdict** | **PHISHING, high confidence** |
